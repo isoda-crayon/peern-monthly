@@ -25,6 +25,42 @@ window.PIAN = {
   },
   issues: [
     {
+      id: "2027-01", year: 2027, month: 1,
+      label: "2027年1月号", short: "1月号",
+      brands: {
+        atelier: {
+          catch: "こんにちは 2027年♪",
+          note: "1月11日はお休みです。",
+          thumb: {"src": "images/2027-01/atelier/thumb.webp", "w": 240, "h": 240},
+          pages: [
+            {"src": "images/2027-01/atelier/p1.webp", "w": 1600, "h": 2262, "sec": "cover", "title": "表紙", "sub": "2027年1月号"},
+            {"src": "images/2027-01/atelier/p2.webp", "w": 1600, "h": 2262, "sec": "subject", "title": "サイズアップ", "sub": "きょうかかだい ①〜④週目"},
+            {"src": "images/2027-01/atelier/p3.webp", "w": 1600, "h": 2262, "sec": "meditation", "title": "ろうそくでホッとタイム", "sub": "めいそうかだい ①〜④週目"},
+            {"src": "images/2027-01/atelier/p4.webp", "w": 1600, "h": 2262, "sec": "main", "title": "スプーンすくい選手権", "sub": "メインかだい ①週目"},
+            {"src": "images/2027-01/atelier/p5.webp", "w": 1600, "h": 2262, "sec": "main", "title": "すごろく（新年バージョン）", "sub": "メインかだい ②週目"},
+            {"src": "images/2027-01/atelier/p6.webp", "w": 1600, "h": 2262, "sec": "main", "title": "お友だちってなんだろう？1", "sub": "メインかだい ③週目"},
+            {"src": "images/2027-01/atelier/p7.webp", "w": 1600, "h": 2262, "sec": "main", "title": "お友だちってなんだろう？2", "sub": "メインかだい ④週目"},
+            {"src": "images/2027-01/atelier/p8.webp", "w": 1600, "h": 2262, "sec": "schedule", "title": "1月のメイン課題スケジュール", "sub": "1か月のよてい／ぼうけんマップ"}
+          ]
+        },
+        nijiiro: {
+          catch: "こんにちは 2027年♪",
+          note: "1月11日はお休みです。",
+          thumb: {"src": "images/2027-01/nijiiro/thumb.webp", "w": 240, "h": 240},
+          pages: [
+            {"src": "images/2027-01/nijiiro/p1.webp", "w": 1600, "h": 2262, "sec": "cover", "title": "表紙", "sub": "2027年1月号"},
+            {"src": "images/2027-01/nijiiro/p2.webp", "w": 1600, "h": 2262, "sec": "subject", "title": "音速飯店", "sub": "きょうかかだい ①〜④週目"},
+            {"src": "images/2027-01/nijiiro/p3.webp", "w": 1600, "h": 2262, "sec": "meditation", "title": "ぽかぽかアイテムでホッとタイム", "sub": "めいそうかだい ①〜④週目"},
+            {"src": "images/2027-01/nijiiro/p4.webp", "w": 1600, "h": 2262, "sec": "main", "title": "さかな（組み立てと写真撮影）", "sub": "メインかだい ①週目"},
+            {"src": "images/2027-01/nijiiro/p5.webp", "w": 1600, "h": 2262, "sec": "main", "title": "さかな（図鑑作り）", "sub": "メインかだい ②週目"},
+            {"src": "images/2027-01/nijiiro/p6.webp", "w": 1600, "h": 2262, "sec": "main", "title": "アートダイアローグ（ねこ）", "sub": "メインかだい ③週目"},
+            {"src": "images/2027-01/nijiiro/p7.webp", "w": 1600, "h": 2262, "sec": "main", "title": "すごろく（新年バージョン）", "sub": "メインかだい ④週目"},
+            {"src": "images/2027-01/nijiiro/p8.webp", "w": 1600, "h": 2262, "sec": "schedule", "title": "1月のメイン課題スケジュール", "sub": "1か月のよてい／ぼうけんマップ"}
+          ]
+        }
+      }
+    },
+    {
       id: "2026-12", year: 2026, month: 12,
       label: "2026年12月号", short: "12月号",
       brands: {
